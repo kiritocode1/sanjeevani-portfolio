@@ -16,7 +16,9 @@ interface ProjectData {
 
 const Casestudy8 = ({ project }: { project?: ProjectData }) => {
 	const defaultProject: ProjectData = {
+		id: "default",
 		title: "How Mercury uses shadcn/ui to build their design system",
+		category: "Education",
 		description:
 			"Once upon a time, in a far-off land, there was a very lazy king who spent all day lounging on his throne. One day, his advisors came to him with a problem: the kingdom was running out of money.",
 		image: "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-1.svg",
