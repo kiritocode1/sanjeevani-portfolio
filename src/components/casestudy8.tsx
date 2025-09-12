@@ -20,7 +20,7 @@ const Casestudy8 = ({ project }: { project?: ProjectData }) => {
 		title: "Educational Excellence Program",
 		category: "Education",
 		description: "A comprehensive educational program that combines teacher training, student counseling, and innovative learning methodologies to create transformative educational experiences.",
-		image: "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-1.svg",
+		image: "/Profile-shot.png",
 		company: "Education Excellence Center",
 		industry: "Educational Services",
 		location: "Mumbai, India",
@@ -103,13 +103,8 @@ const Casestudy8 = ({ project }: { project?: ProjectData }) => {
 				<aside className="lg:max-w-[300px]">
 					<div className="border-border bg-accent flex flex-col items-start rounded-lg border py-6 md:py-8">
 						<div className="mb-8 px-6">
-							<Image
-								src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/logos/company/fictional-company-logo-3.svg"
-								alt="placeholder"
-								className="max-h-8 w-full"
-								width={200}
-								height={32}
-							/>
+							<div className="text-lg font-bold text-primary">Edutrack Career Counselling</div>
+							<div className="text-xs text-muted-foreground">Educational Excellence Center</div>
 						</div>
 						<div className="mb-5 px-6 last:mb-0">
 							<div className="mb-2 text-xs font-semibold">Company</div>

@@ -13,11 +13,11 @@ export default function SidebarGabi() {
 					>
 						<div className="m3-label text-foreground mb-[42px]">Edutrack Career Counselling // 2025</div>
 					</Link>
-					<div className="font-sans font-regular text-[48px]  text-foreground my-[-0] leading-tight">
+					<Link href="/" className="font-sans font-regular text-[48px]  text-foreground my-[-0] leading-tight">
 						Sanjeevani
 						<br />
 						Bhalivade
-					</div>
+					</Link>
 				</div>
 
 				{/* Bottom section with bio and links */}
