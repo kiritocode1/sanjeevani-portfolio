@@ -39,7 +39,8 @@ export default function Project2Page() {
 									</p>
 
 									<blockquote className="border-l-4 border-gray-300 pl-4 italic text-xs mb-4">
-										&ldquo;This workshop didn&apos;t just help me choose a career—it helped me discover who I really am and what I&apos;m truly passionate about.&rdquo;
+										&ldquo;The career guidance workshop opened my eyes to possibilities I never considered. I now have a clear path forward and feel confident about my
+										future.&rdquo;
 									</blockquote>
 
 									<h3 className="text-base font-medium mb-3">Counseling Approach</h3>

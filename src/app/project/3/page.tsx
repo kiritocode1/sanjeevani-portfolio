@@ -39,7 +39,8 @@ export default function Project3Page() {
 									</p>
 
 									<blockquote className="border-l-4 border-gray-300 pl-4 italic text-xs mb-4">
-										&ldquo;The handwriting analysis revealed aspects of my personality I never knew existed. It was like looking into a mirror of my subconscious mind.&rdquo;
+										&ldquo;The handwriting analysis provided incredible insights into my personality and behavior patterns. It helped me understand myself better and make positive
+										changes.&rdquo;
 									</blockquote>
 
 									<h3 className="text-base font-medium mb-3">Analysis Methodology</h3>

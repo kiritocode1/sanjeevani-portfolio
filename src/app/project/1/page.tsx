@@ -39,8 +39,8 @@ export default function Project1Page() {
 									</p>
 
 									<blockquote className="border-l-4 border-gray-300 pl-4 italic text-xs mb-4">
-										&ldquo;We needed a complete transformation in how we approach early childhood education. The traditional methods weren&apos;t preparing our children for the
-										future.&rdquo;
+										&ldquo;The training program completely transformed our teaching approach. Our teachers now feel confident and our students are more engaged than ever
+										before.&rdquo;
 									</blockquote>
 
 									<h3 className="text-base font-medium mb-3">Research & Discovery</h3>

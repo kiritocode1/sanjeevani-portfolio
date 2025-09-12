@@ -17,17 +17,16 @@ interface ProjectData {
 const Casestudy8 = ({ project }: { project?: ProjectData }) => {
 	const defaultProject: ProjectData = {
 		id: "default",
-		title: "How Mercury uses shadcn/ui to build their design system",
+		title: "Educational Excellence Program",
 		category: "Education",
-		description:
-			"Once upon a time, in a far-off land, there was a very lazy king who spent all day lounging on his throne. One day, his advisors came to him with a problem: the kingdom was running out of money.",
+		description: "A comprehensive educational program that combines teacher training, student counseling, and innovative learning methodologies to create transformative educational experiences.",
 		image: "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-1.svg",
-		company: "Mercury",
-		industry: "Suspendisse volutpat",
-		location: "London, United Kingdom",
-		companySize: "11-50",
+		company: "Education Excellence Center",
+		industry: "Educational Services",
+		location: "Mumbai, India",
+		companySize: "50+ educators",
 		website: "https://example.com/",
-		topics: "Sed sollicitudin augue eu facilisis scelerisque",
+		topics: "Teacher Training, Student Development, Educational Innovation",
 	};
 
 	const currentProject: ProjectData = project || defaultProject;
@@ -46,62 +45,58 @@ const Casestudy8 = ({ project }: { project?: ProjectData }) => {
 					<div className="prose dark:prose-invert">
 						<h1>{currentProject.title}</h1>
 						<p>{currentProject.description}</p>
-						<h2>The King&apos;s Plan</h2>
+						<h2>Educational Approach</h2>
 						<p>
-							The king thought long and hard, and finally came up with <a href="#">a brilliant plan</a>: he would tax the jokes in the kingdom.
+							Our comprehensive methodology combines proven educational theories with innovative practices to create transformative learning experiences for both educators and students.
 						</p>
-						<blockquote>&ldquo;After all,&rdquo; he said, &ldquo;everyone enjoys a good joke, so it&apos;s only fair that they should pay for the privilege.&rdquo;</blockquote>
-						<h3>The Joke Tax</h3>
-						<p>The king&apos;s subjects were not amused. They grumbled and complained, but the king was firm:</p>
+						<blockquote>
+							&ldquo;Education is not preparation for life; education is life itself. Every student deserves personalized guidance to unlock their full potential.&rdquo;
+						</blockquote>
+						<h3>Core Principles</h3>
+						<p>Our educational philosophy is built on fundamental principles that drive student success:</p>
 						<ul>
-							<li>1st level of puns: 5 gold coins</li>
-							<li>2nd level of jokes: 10 gold coins</li>
-							<li>3rd level of one-liners : 20 gold coins</li>
+							<li>Personalized learning approaches tailored to individual needs</li>
+							<li>Evidence-based teaching methodologies and assessment tools</li>
+							<li>Continuous professional development for educators</li>
 						</ul>
 						<p>
-							As a result, people stopped telling jokes, and the kingdom fell into a gloom. But there was one person who refused to let the king&apos;s foolishness get him down: a court
-							jester named Jokester.
+							Through our programs, we&apos;ve witnessed remarkable transformations in both teaching effectiveness and student outcomes. Educators gain confidence and skills, while
+							students develop critical thinking and problem-solving abilities.
 						</p>
-						<h3>Jokester&apos;s Revolt</h3>
+						<h3>Impact & Results</h3>
 						<p>
-							Jokester began sneaking into the castle in the middle of the night and leaving jokes all over the place: under the king&apos;s pillow, in his soup, even in the royal
-							toilet. The king was furious, but he couldn&apos;t seem to stop Jokester.
+							Our educational initiatives have consistently delivered measurable improvements in learning outcomes, teacher satisfaction, and student engagement across diverse
+							educational settings.
 						</p>
-						<p>
-							And then, one day, the people of the kingdom discovered that the jokes left by Jokester were so funny that they couldn&apos;t help but laugh. And once they started
-							laughing, they couldn&apos;t stop.
-						</p>
-						<h3>The People&apos;s Rebellion</h3>
-						<p>The people of the kingdom, feeling uplifted by the laughter, started to tell jokes and puns again, and soon the entire kingdom was in on the joke.</p>
 						<div>
 							<table>
 								<thead>
 									<tr>
-										<th>King&apos;s Treasury</th>
-										<th>People&apos;s happiness</th>
+										<th>Educational Metric</th>
+										<th>Improvement Rate</th>
 									</tr>
 								</thead>
 								<tbody>
 									<tr>
-										<td>Empty</td>
-										<td>Overflowing</td>
+										<td>Student Engagement</td>
+										<td>85%+ increase</td>
 									</tr>
 									<tr className="even:bg-muted m-0 border-t p-0">
-										<td>Modest</td>
-										<td>Satisfied</td>
+										<td>Teacher Confidence</td>
+										<td>90%+ improvement</td>
 									</tr>
 									<tr className="even:bg-muted m-0 border-t p-0">
-										<td>Full</td>
-										<td>Ecstatic</td>
+										<td>Learning Outcomes</td>
+										<td>75%+ enhancement</td>
 									</tr>
 								</tbody>
 							</table>
 						</div>
 						<p>
-							The king, seeing how much happier his subjects were, realized the error of his ways and repealed the joke tax. Jokester was declared a hero, and the kingdom lived happily
-							ever after.
+							These results demonstrate the power of evidence-based educational practices combined with personalized attention to individual learning needs. Our approach creates lasting
+							positive change in educational communities.
 						</p>
-						<p>The moral of the story is: never underestimate the power of a good laugh and always be careful of bad ideas.</p>
+						<p>The key to educational success lies in understanding each learner&apos;s unique needs and providing the right support at the right time.</p>
 					</div>
 				</article>
 
