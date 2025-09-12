@@ -27,8 +27,6 @@ const defaultProjects: Project[] = [
 ];
 
 export default function Gallery({ projects = defaultProjects }: GalleryProps) {
-	const categories = ["All", "Training", "Counseling", "Analysis", "Education", "Testimonials", "Tools"];
-
 	return (
 		<div className="flex flex-col h-full">
 			{/* Projects grid */}

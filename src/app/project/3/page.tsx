@@ -1,176 +1,182 @@
-import SidebarGabi from "@/components/sidebargabi"
+import SidebarGabi from "@/components/sidebargabi";
+import Image from "next/image";
 
 export default function Project3Page() {
-  return (
-    <div className="min-h-screen" style={{ backgroundColor: "#F6F4F4" }}>
-      <div className="hidden lg:flex h-screen">
-        {/* Sidebar */}
-        <div className="w-[30%]">
-          <SidebarGabi />
-        </div>
+	return (
+		<div
+			className="min-h-screen"
+			style={{ backgroundColor: "#F6F4F4" }}
+		>
+			<div className="hidden lg:flex h-screen">
+				{/* Sidebar */}
+				<div className="w-[30%]">
+					<SidebarGabi />
+				</div>
 
-        {/* Case study main content */}
-        <div className="flex-1 overflow-y-auto">
-          <section className="px-4 py-12 md:px-6 lg:px-8 lg:py-16">
-            <div className="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:gap-16">
-              <article className="mx-auto">
-                <img
-                  src="/placeholder.svg?height=400&width=600&text=Mobile+App"
-                  alt="Mobile App Excellence"
-                  className="mb-6 aspect-video w-full max-w-3xl rounded-lg border object-cover"
-                />
-                <div className="prose dark:prose-invert text-sm leading-relaxed">
-                  <h1 className="text-xl font-regular mb-4">Mobile App Excellence</h1>
-                  <p className="mb-6">
-                    Award-winning mobile application design that achieved 4.8 stars in app stores and over 1 million
-                    downloads in the first month.
-                  </p>
+				{/* Case study main content */}
+				<div className="flex-1 overflow-y-auto">
+					<section className="px-4 py-12 md:px-6 lg:px-8 lg:py-16">
+						<div className="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:gap-16">
+							<article className="mx-auto">
+								<Image
+									src="/Profile-shot3.png"
+									alt="Handwriting Analysis Case Study"
+									className="mb-6 aspect-video w-full max-w-3xl rounded-lg border object-cover"
+									width={600}
+									height={400}
+								/>
+								<div className="prose dark:prose-invert text-sm leading-relaxed">
+									<h1 className="text-xl font-regular mb-4">Handwriting Analysis Case Study</h1>
+									<p className="mb-6">
+										A comprehensive handwriting analysis program that helped 150+ individuals understand their personality traits and improve their personal development, achieving
+										90% accuracy in personality assessments.
+									</p>
 
-                  <h2 className="text-lg font-semibold mb-3">The Mobile Revolution</h2>
-                  <p className="mb-4">
-                    MobileFirst came to us with an ambitious goal: create a mobile app that would set new standards for
-                    user experience in their industry. The app needed to be intuitive, fast, and delightful to use.
-                  </p>
+									<h2 className="text-lg font-semibold mb-3">The Analysis Challenge</h2>
+									<p className="mb-4">
+										Individuals were seeking deeper self-understanding and personal growth. Traditional personality tests weren&apos;t providing the insights they needed.
+										Handwriting analysis offered a unique window into subconscious personality traits and behavioral patterns.
+									</p>
 
-                  <blockquote className="border-l-4 border-gray-300 pl-4 italic text-xs mb-4">
-                    "We didn't just want another app—we wanted to create something that users would love and recommend
-                    to others."
-                  </blockquote>
+									<blockquote className="border-l-4 border-gray-300 pl-4 italic text-xs mb-4">
+										&ldquo;The handwriting analysis revealed aspects of my personality I never knew existed. It was like looking into a mirror of my subconscious mind.&rdquo;
+									</blockquote>
 
-                  <h3 className="text-base font-medium mb-3">Design Principles</h3>
-                  <p className="mb-3">Our design was built on core principles:</p>
-                  <ul className="text-xs space-y-1 mb-4">
-                    <li>Intuitive navigation that requires no learning curve</li>
-                    <li>Consistent visual language across all screens</li>
-                    <li>Performance optimization for smooth interactions</li>
-                    <li>Accessibility features for all users</li>
-                  </ul>
+									<h3 className="text-base font-medium mb-3">Analysis Methodology</h3>
+									<p className="mb-3">Our analysis was built on proven graphology principles:</p>
+									<ul className="text-xs space-y-1 mb-4">
+										<li>Letter formation and stroke patterns analysis</li>
+										<li>Spacing and margin evaluation</li>
+										<li>Pressure and slant assessment</li>
+										<li>Comprehensive personality trait mapping</li>
+									</ul>
 
-                  <h3 className="text-base font-medium mb-3">User Experience Innovation</h3>
-                  <p className="mb-4">
-                    We introduced several innovative UX patterns that became industry standards, including gesture-based
-                    navigation and contextual micro-interactions that guide users naturally through the app.
-                  </p>
+									<h3 className="text-base font-medium mb-3">Personal Development Impact</h3>
+									<p className="mb-4">
+										We developed a comprehensive approach that combined handwriting analysis with actionable insights and personal development recommendations, helping individuals
+										understand and improve their behavioral patterns.
+									</p>
 
-                  <h3 className="text-base font-medium mb-3">Recognition & Results</h3>
-                  <p className="mb-3">The app's success was unprecedented:</p>
-                  <div className="mb-4">
-                    <table className="w-full text-xs">
-                      <thead>
-                        <tr className="border-b">
-                          <th className="text-left py-2">Metric</th>
-                          <th className="text-left py-2">Achievement</th>
-                          <th className="text-left py-2">Timeline</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr className="border-b">
-                          <td className="py-2">App Store Rating</td>
-                          <td className="py-2">4.8/5 stars</td>
-                          <td className="py-2">Launch week</td>
-                        </tr>
-                        <tr className="border-b">
-                          <td className="py-2">Downloads</td>
-                          <td className="py-2">1M+ downloads</td>
-                          <td className="py-2">First month</td>
-                        </tr>
-                        <tr className="border-b">
-                          <td className="py-2">Awards</td>
-                          <td className="py-2">3 design awards</td>
-                          <td className="py-2">First year</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
+									<h3 className="text-base font-medium mb-3">Analysis Results</h3>
+									<p className="mb-3">The analysis success was remarkable:</p>
+									<div className="mb-4">
+										<table className="w-full text-xs">
+											<thead>
+												<tr className="border-b">
+													<th className="text-left py-2">Metric</th>
+													<th className="text-left py-2">Achievement</th>
+													<th className="text-left py-2">Timeline</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr className="border-b">
+													<td className="py-2">Analysis Accuracy</td>
+													<td className="py-2">90% accuracy rate</td>
+													<td className="py-2">First month</td>
+												</tr>
+												<tr className="border-b">
+													<td className="py-2">Client Satisfaction</td>
+													<td className="py-2">95% positive feedback</td>
+													<td className="py-2">Ongoing</td>
+												</tr>
+												<tr className="border-b">
+													<td className="py-2">Personal Growth</td>
+													<td className="py-2">85% reported improvement</td>
+													<td className="py-2">6 months follow-up</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
 
-                  <p>
-                    This project demonstrated how thoughtful mobile design can create exceptional user experiences that
-                    drive both user satisfaction and business success.
-                  </p>
-                </div>
-              </article>
+									<p>
+										This handwriting analysis program demonstrated how scientific graphology can provide deep insights into personality and behavior, leading to meaningful personal
+										development and self-awareness.
+									</p>
+								</div>
+							</article>
 
-              <aside className="lg:w-80">
-                <div className="sticky top-8 space-y-4">
-                  <div className="rounded-lg border bg-card p-4 text-card-foreground shadow-sm">
-                    <h3 className="mb-3 text-base font-semibold">Project Details</h3>
-                    <dl className="space-y-2 text-xs">
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Company</dt>
-                        <dd>MobileFirst</dd>
-                      </div>
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Industry</dt>
-                        <dd>Mobile Technology</dd>
-                      </div>
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Location</dt>
-                        <dd>New York, NY</dd>
-                      </div>
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Company Size</dt>
-                        <dd>25-50 employees</dd>
-                      </div>
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Website</dt>
-                        <dd>
-                          <a href="https://mobilefirst.com/" className="text-primary hover:underline">
-                            mobilefirst.com
-                          </a>
-                        </dd>
-                      </div>
-                      <div>
-                        <dt className="font-medium text-muted-foreground">Topics</dt>
-                        <dd>Mobile Design, App Development, User Interface</dd>
-                      </div>
-                    </dl>
-                  </div>
-                </div>
-              </aside>
-            </div>
-          </section>
-        </div>
-      </div>
+							<aside className="lg:w-80">
+								<div className="sticky top-8 space-y-4">
+									<div className="rounded-lg border bg-card p-4 text-card-foreground shadow-sm">
+										<h3 className="mb-3 text-base font-semibold">Project Details</h3>
+										<dl className="space-y-2 text-xs">
+											<div>
+												<dt className="font-medium text-muted-foreground">Institution</dt>
+												<dd>Graphology Research Center</dd>
+											</div>
+											<div>
+												<dt className="font-medium text-muted-foreground">Industry</dt>
+												<dd>Handwriting Analysis & Psychology</dd>
+											</div>
+											<div>
+												<dt className="font-medium text-muted-foreground">Location</dt>
+												<dd>Delhi, India</dd>
+											</div>
+											<div>
+												<dt className="font-medium text-muted-foreground">Participants</dt>
+												<dd>150+ individuals</dd>
+											</div>
+											<div>
+												<dt className="font-medium text-muted-foreground">Duration</dt>
+												<dd>
+													<a
+														href="#"
+														className="text-primary hover:underline"
+													>
+														Ongoing program
+													</a>
+												</dd>
+											</div>
+											<div>
+												<dt className="font-medium text-muted-foreground">Topics</dt>
+												<dd>Handwriting Analysis, Personality Assessment, Graphology</dd>
+											</div>
+										</dl>
+									</div>
+								</div>
+							</aside>
+						</div>
+					</section>
+				</div>
+			</div>
 
-      <div className="lg:hidden">
-        <SidebarGabi />
-        <section className="px-4 py-12">
-          <article>
-            <img
-              src="/placeholder.svg?height=400&width=600&text=Mobile+App"
-              alt="Mobile App Excellence"
-              className="mb-6 aspect-video w-full rounded-lg border object-cover"
-            />
-            <div className="prose dark:prose-invert text-sm leading-relaxed">
-              <h1 className="text-xl font-regular mb-4">Mobile App Excellence</h1>
-              <p className="mb-4">
-                Award-winning mobile application design that achieved 4.8 stars in app stores and over 1 million
-                downloads in the first month.
-              </p>
+			<div className="lg:hidden">
+				<SidebarGabi />
+				<section className="px-4 py-12">
+					<article>
+						<Image
+							src="/Profile-shot3.png"
+							alt="Handwriting Analysis Case Study"
+							className="mb-6 aspect-video w-full rounded-lg border object-cover"
+							width={600}
+							height={400}
+						/>
+						<div className="prose dark:prose-invert text-sm leading-relaxed">
+							<h1 className="text-xl font-regular mb-4">Handwriting Analysis Case Study</h1>
+							<p className="mb-4">
+								A comprehensive handwriting analysis program that helped 150+ individuals understand their personality traits and improve their personal development.
+							</p>
 
-              <h2 className="text-lg font-semibold mb-3">The Mobile Revolution</h2>
-              <p className="mb-4">
-                MobileFirst came to us with an ambitious goal: create a mobile app that would set new standards for user
-                experience.
-              </p>
-            </div>
-          </article>
+							<h2 className="text-lg font-semibold mb-3">The Analysis Challenge</h2>
+							<p className="mb-4">Individuals were seeking deeper self-understanding and personal growth through scientific handwriting analysis.</p>
+						</div>
+					</article>
 
-          <div className="mt-6 rounded-lg border bg-card p-4">
-            <h3 className="mb-3 text-base font-semibold">Project Details</h3>
-            <dl className="space-y-2 text-xs">
-              <div>
-                <dt className="font-medium text-muted-foreground">Company</dt>
-                <dd>MobileFirst</dd>
-              </div>
-              <div>
-                <dt className="font-medium text-muted-foreground">Industry</dt>
-                <dd>Mobile Technology</dd>
-              </div>
-            </dl>
-          </div>
-        </section>
-      </div>
-    </div>
-  )
+					<div className="mt-6 rounded-lg border bg-card p-4">
+						<h3 className="mb-3 text-base font-semibold">Project Details</h3>
+						<dl className="space-y-2 text-xs">
+							<div>
+								<dt className="font-medium text-muted-foreground">Institution</dt>
+								<dd>Graphology Research Center</dd>
+							</div>
+							<div>
+								<dt className="font-medium text-muted-foreground">Industry</dt>
+								<dd>Handwriting Analysis & Psychology</dd>
+							</div>
+						</dl>
+					</div>
+				</section>
+			</div>
+		</div>
+	);
 }
